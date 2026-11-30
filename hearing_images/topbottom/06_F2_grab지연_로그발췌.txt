@@ -1,0 +1,16 @@
+11:41:50:9,[SEQ]   BOTTOM · SHOT_F2_P1 · [MoveZ] Z축 이동 (ZIndex=23, Delay=0ms)
+11:41:50:9,[SEQ]   BOTTOM · SHOT_F2_P1 · [DatumPhase] 기준점 검출 — 등록 Datum 1개
+11:41:51:3,[SEQ]   BOTTOM · SHOT_F2_P1 · [DatumPhase] 완료 — 검출성공 0 / 실패 0 / 캐시재사용 1 (0.32초)
+11:42:09:6,[SEQ]   BOTTOM · SHOT_F2_P1 · [Grab] 검사 이미지 촬영 완료 (18.36초)
+11:42:09:6,[SEQ]   BOTTOM · SHOT_F2_P1 · [Measure] 측정 시작 — FAI 1개
+11:42:09:7,[SEQ]   BOTTOM · SHOT_F2_P1 · [Measure] 완료 — 측정 1개 (공차이탈 1개), 판정 NG (0.08초) │ 알고리즘: EdgeToLineDistance×1
+11:42:09:7,[SEQ] BOTTOM · SHOT_F2_P1 완료 OK — 18.79초
+11:42:09:8,[SEQ] ── BOTTOM 루틴 종료 OK — 액션 1개, 합계 18.83초 ──
+11:42:10:2,[PREP] site=1 Type=1 seq=BOTTOM z=24 조명세팅=True
+11:42:10:2,[SEQ] ── BOTTOM 루틴 시작 (대상 액션 1개) ──
+11:42:10:3,[SEQ] BOTTOM · SHOT_F2_P2 시작
+11:42:10:3,[SEQ]   BOTTOM · SHOT_F2_P2 · [MoveZ] Z축 이동 (ZIndex=24, Delay=0ms)
+11:42:10:3,[SEQ]   BOTTOM · SHOT_F2_P2 · [DatumPhase] 기준점 검출 — 등록 Datum 1개
+11:42:10:6,[SEQ]   BOTTOM · SHOT_F2_P2 · [DatumPhase] 완료 — 검출성공 0 / 실패 0 / 캐시재사용 1 (0.30초)
+11:42:12:8,[SEQ]   BOTTOM · SHOT_F2_P2 · [Grab] 검사 이미지 촬영 완료 (2.20초)
+11:42:12:8,[SEQ]   BOTTOM · SHOT_F2_P2 · [Measure] 측정 시작 — FAI 1개
